@@ -13,7 +13,7 @@ curl -H "Authorization: Bearer $STATS_KEY" \
   -o adawat-source.tar.xz \
   https://site-9v48aa.freebuff.site/api/backup
 
-sha256sum adawat-source.tar.xz   # 8708c04d47ea9c0a4dedddcd20bf2e1140794b23419ea29cdbf0d2249849eba9
+sha256sum adawat-source.tar.xz   # 2ada24eb93d95c1ba34ef7531d442e4c921e1f5390de724b46c3a9bfb5485b94
 tar -xJf adawat-source.tar.xz
 cd tools-site && npm ci && npm run build
 ```
@@ -24,7 +24,7 @@ cd tools-site && npm ci && npm run build
 
 ## لماذا ليس هنا
 
-رفع 134 ملفًا عبر واجهة GitHub يحتاج نقل محتوى كبير. الأرشيف في R2 أنظف وأسرع.
+رفع 134 ملفًا عبر واجهة GitHub يحتاج نقل محتوى كبير في كل مرة.
 لمن يريد نسخة مستقلة كاملة على GitHub: أضف مفتاحًا في Secrets باسم `GITHUB_TOKEN`
 وسأدفع السجل الكامل بكل الملفات.
 
